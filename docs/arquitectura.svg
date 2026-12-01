@@ -1,0 +1,198 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1540 1150" width="1540" height="1150" font-family="Inter, Segoe UI, Arial, sans-serif">
+<defs>
+<marker id="fn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0B3D5C"/></marker>
+<marker id="fo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#F2662F"/></marker>
+<marker id="fg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#6B7782"/></marker>
+</defs>
+<rect width="1540" height="1150" fill="#FCFBF9"/>
+<text x="40" y="44" font-family="Outfit, Inter, Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#0B3D5C">ViajaPe · Arquitectura de la solución</text>
+<text x="40" y="68" font-size="13.5" fill="#6B7782">Frontend SPA + API Gateway + 4 microservicios .NET 10 en capas + SQL Server con un esquema por servicio.</text>
+<rect x="40" y="92" width="400" height="66" rx="16" fill="#fff" stroke="#6B7782" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="58" y="118" font-size="13" fill="#0B3D5C" font-weight="700" text-anchor="start" font-family="Outfit, Inter, Segoe UI, Arial, sans-serif">Servicio externo · OpenFreeMap</text>
+<text x="58" y="140" font-size="12" fill="#6B7782" font-weight="400" text-anchor="start" font-family="Inter, Segoe UI, Arial, sans-serif">Teselas del mapa (estilo Positron), sin API key</text>
+<rect x="40" y="200" width="400" height="200" rx="16" fill="#fff" stroke="#D9E1E8" stroke-width="1.2"/>
+<path d="M40 214 a14 14 0 0 1 14 -14 h372 a14 14 0 0 1 14 14 v30 h-400 z" fill="#0B3D5C"/>
+<text x="56" y="228" font-size="16" fill="#fff" font-weight="700" text-anchor="start" font-family="Outfit, Inter, Segoe UI, Arial, sans-serif">Cliente web</text>
+<text x="424" y="228" font-size="12" fill="#fff" font-weight="500" text-anchor="end" font-family="Inter, Segoe UI, Arial, sans-serif">React + Vite · Vercel</text>
+<text x="60" y="272" font-size="12.5" fill="#1F2328" font-weight="400" text-anchor="start" font-family="Inter, Segoe UI, Arial, sans-serif">• SPA: búsqueda, mapa de asientos, compra y panel</text>
+<text x="60" y="295" font-size="12.5" fill="#1F2328" font-weight="400" text-anchor="start" font-family="Inter, Segoe UI, Arial, sans-serif">• Guarda el JWT y lo envía en cada solicitud</text>
+<text x="60" y="318" font-size="12.5" fill="#1F2328" font-weight="400" text-anchor="start" font-family="Inter, Segoe UI, Arial, sans-serif">• MapLibre dibuja el recorrido de la ruta</text>
+<text x="60" y="341" font-size="12.5" fill="#1F2328" font-weight="400" text-anchor="start" font-family="Inter, Segoe UI, Arial, sans-serif">• Recharts para los gráficos del panel</text>
+<text x="60" y="364" font-size="12.5" fill="#1F2328" font-weight="400" text-anchor="start" font-family="Inter, Segoe UI, Arial, sans-serif">• VITE_API_URL apunta solo al gateway</text>
+<path d="M240 200 V160" fill="none" stroke="#6B7782" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#fg)"/>
+<rect x="261.96" y="169" width="112.08000000000001" height="20" rx="10" fill="#fff" stroke="#6B7782" stroke-width="1"/>
+<text x="318.0" y="183" font-size="10.5" fill="#6B7782" font-weight="600" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif">teselas del mapa</text>
+<rect x="560" y="200" width="500" height="200" rx="16" fill="#fff" stroke="#0B3D5C" stroke-width="1.6"/>
+<path d="M560 214 a14 14 0 0 1 14 -14 h472 a14 14 0 0 1 14 14 v30 h-500 z" fill="#0B3D5C"/>
+<text x="576" y="228" font-size="16" fill="#fff" font-weight="700" text-anchor="start" font-family="Outfit, Inter, Segoe UI, Arial, sans-serif">API Gateway · Ocelot</text>
+<text x="1044" y="228" font-size="12" fill="#fff" font-weight="500" text-anchor="end" font-family="Inter, Segoe UI, Arial, sans-serif">:5000</text>
+<text x="580" y="268" font-size="12.5" fill="#1F2328" font-weight="600" text-anchor="start" font-family="Inter, Segoe UI, Arial, sans-serif">Único punto de entrada · valida el JWT · CORS para el frontend</text>
+<rect x="580" y="286" width="460" height="21" rx="6" fill="#F5EFE6"/>
+<text x="592" y="301" font-size="12" fill="#0B3D5C" font-weight="600" text-anchor="start" font-family="Inter, Segoe UI, Arial, sans-serif">/api/auth, /api/usuarios</text>
+<text x="1028" y="301" font-size="12" fill="#B4471C" font-weight="700" text-anchor="end" font-family="Inter, Segoe UI, Arial, sans-serif">→ Auth</text>
+<rect x="580" y="311" width="460" height="21" rx="6" fill="#fff"/>
+<text x="592" y="326" font-size="12" fill="#0B3D5C" font-weight="600" text-anchor="start" font-family="Inter, Segoe UI, Arial, sans-serif">/api/terminales, rutas, buses, viajes</text>
+<text x="1028" y="326" font-size="12" fill="#B4471C" font-weight="700" text-anchor="end" font-family="Inter, Segoe UI, Arial, sans-serif">→ Catálogo</text>
+<rect x="580" y="336" width="460" height="21" rx="6" fill="#F5EFE6"/>
+<text x="592" y="351" font-size="12" fill="#0B3D5C" font-weight="600" text-anchor="start" font-family="Inter, Segoe UI, Arial, sans-serif">/api/asientos, ordenes, boletos</text>
+<text x="1028" y="351" font-size="12" fill="#B4471C" font-weight="700" text-anchor="end" font-family="Inter, Segoe UI, Arial, sans-serif">→ Ventas</text>
+<rect x="580" y="361" width="460" height="21" rx="6" fill="#fff"/>
+<text x="592" y="376" font-size="12" fill="#0B3D5C" font-weight="600" text-anchor="start" font-family="Inter, Segoe UI, Arial, sans-serif">/api/pagos, /api/reportes</text>
+<text x="1028" y="376" font-size="12" fill="#B4471C" font-weight="700" text-anchor="end" font-family="Inter, Segoe UI, Arial, sans-serif">→ Pagos</text>
+<path d="M440 300 H556" fill="none" stroke="#0B3D5C" stroke-width="1.8" marker-end="url(#fn)"/>
+<rect x="453.72" y="272" width="88.56" height="20" rx="10" fill="#fff" stroke="#0B3D5C" stroke-width="1"/>
+<text x="498.0" y="286" font-size="10.5" fill="#0B3D5C" font-weight="600" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif">HTTPS · JSON</text>
+<rect x="459.6" y="307" width="76.80000000000001" height="20" rx="10" fill="#fff" stroke="#F2662F" stroke-width="1"/>
+<text x="498.0" y="321" font-size="10.5" fill="#F2662F" font-weight="600" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif">Bearer JWT</text>
+<rect x="1150" y="92" width="350" height="308" rx="16" fill="#F5EFE6" stroke="#F2662F" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="1170" y="122" font-size="15" fill="#0B3D5C" font-weight="700" text-anchor="start" font-family="Outfit, Inter, Segoe UI, Arial, sans-serif">Variables de entorno</text>
+<text x="1170" y="142" font-size="12" fill="#6B7782" font-weight="400" text-anchor="start" font-family="Inter, Segoe UI, Arial, sans-serif">Nada sensible en el repositorio</text>
+<rect x="1170" y="158" width="310" height="24" rx="6" fill="#fff" stroke="#D9E1E8"/>
+<text x="1180" y="175" font-size="11.5" fill="#1F2328" font-weight="600" text-anchor="start" font-family="Consolas, Menlo, monospace">ConnectionStrings__ViajaPe</text>
+<rect x="1170" y="190" width="310" height="24" rx="6" fill="#fff" stroke="#D9E1E8"/>
+<text x="1180" y="207" font-size="11.5" fill="#1F2328" font-weight="600" text-anchor="start" font-family="Consolas, Menlo, monospace">Jwt__Clave · Jwt__Emisor · Jwt__Audiencia</text>
+<rect x="1170" y="222" width="310" height="24" rx="6" fill="#fff" stroke="#D9E1E8"/>
+<text x="1180" y="239" font-size="11.5" fill="#1F2328" font-weight="600" text-anchor="start" font-family="Consolas, Menlo, monospace">ClaveInterna</text>
+<rect x="1170" y="254" width="310" height="24" rx="6" fill="#fff" stroke="#D9E1E8"/>
+<text x="1180" y="271" font-size="11.5" fill="#1F2328" font-weight="600" text-anchor="start" font-family="Consolas, Menlo, monospace">Servicios__CatalogoUrl · Servicios__VentasUrl</text>
+<rect x="1170" y="286" width="310" height="24" rx="6" fill="#fff" stroke="#D9E1E8"/>
+<text x="1180" y="303" font-size="11.5" fill="#1F2328" font-weight="600" text-anchor="start" font-family="Consolas, Menlo, monospace">Cors__Origenes</text>
+<rect x="1170" y="318" width="310" height="24" rx="6" fill="#fff" stroke="#D9E1E8"/>
+<text x="1180" y="335" font-size="11.5" fill="#1F2328" font-weight="600" text-anchor="start" font-family="Consolas, Menlo, monospace">VITE_API_URL (frontend)</text>
+<text x="1170" y="384" font-size="12" fill="#B4471C" font-weight="600" text-anchor="start" font-family="Inter, Segoe UI, Arial, sans-serif">Plantilla: .env.example</text>
+<rect x="40" y="500" width="330" height="220" rx="16" fill="#fff" stroke="#D9E1E8" stroke-width="1.2"/>
+<path d="M40 514 a14 14 0 0 1 14 -14 h302 a14 14 0 0 1 14 14 v30 h-330 z" fill="#0B3D5C"/>
+<text x="56" y="528" font-size="16" fill="#fff" font-weight="700" text-anchor="start" font-family="Outfit, Inter, Segoe UI, Arial, sans-serif">Microservicio Auth</text>
+<text x="354" y="528" font-size="12" fill="#fff" font-weight="500" text-anchor="end" font-family="Inter, Segoe UI, Arial, sans-serif">:5101</text>
+<rect x="56.0" y="558" width="70.0" height="24" rx="12.0" fill="#E3EEF5"/>
+<text x="91.0" y="574.0" font-size="11.5" fill="#0B3D5C" font-weight="600" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif">Api</text>
+<rect x="132.0" y="558" width="70.0" height="24" rx="12.0" fill="#F5EFE6"/>
+<text x="167.0" y="574.0" font-size="11.5" fill="#0B3D5C" font-weight="600" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif">Negocio</text>
+<rect x="208.0" y="558" width="70.0" height="24" rx="12.0" fill="#E3EEF5"/>
+<text x="243.0" y="574.0" font-size="11.5" fill="#0B3D5C" font-weight="600" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif">Datos</text>
+<rect x="284.0" y="558" width="70.0" height="24" rx="12.0" fill="#F5EFE6"/>
+<text x="319.0" y="574.0" font-size="11.5" fill="#0B3D5C" font-weight="600" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif">Entidades</text>
+<text x="58" y="612" font-size="12.3" fill="#1F2328" font-weight="400" text-anchor="start" font-family="Inter, Segoe UI, Arial, sans-serif">• Registro y login</text>
+<text x="58" y="634" font-size="12.3" fill="#1F2328" font-weight="400" text-anchor="start" font-family="Inter, Segoe UI, Arial, sans-serif">• Emite el JWT · BCrypt</text>
+<text x="58" y="656" font-size="12.3" fill="#1F2328" font-weight="400" text-anchor="start" font-family="Inter, Segoe UI, Arial, sans-serif">• Roles Admin, Vendedor, Cliente</text>
+<text x="58" y="690" font-size="11.3" fill="#6B7782" font-weight="600" text-anchor="start" font-family="Inter, Segoe UI, Arial, sans-serif">EF Core Code First · DTOs · AutoMapper</text>
+<text x="58" y="707" font-size="11.3" fill="#6B7782" font-weight="600" text-anchor="start" font-family="Inter, Segoe UI, Arial, sans-serif">Valida el JWT con la misma clave</text>
+<rect x="420" y="500" width="330" height="220" rx="16" fill="#fff" stroke="#D9E1E8" stroke-width="1.2"/>
+<path d="M420 514 a14 14 0 0 1 14 -14 h302 a14 14 0 0 1 14 14 v30 h-330 z" fill="#0B3D5C"/>
+<text x="436" y="528" font-size="16" fill="#fff" font-weight="700" text-anchor="start" font-family="Outfit, Inter, Segoe UI, Arial, sans-serif">Microservicio Catálogo</text>
+<text x="734" y="528" font-size="12" fill="#fff" font-weight="500" text-anchor="end" font-family="Inter, Segoe UI, Arial, sans-serif">:5102</text>
+<rect x="436.0" y="558" width="70.0" height="24" rx="12.0" fill="#E3EEF5"/>
+<text x="471.0" y="574.0" font-size="11.5" fill="#0B3D5C" font-weight="600" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif">Api</text>
+<rect x="512.0" y="558" width="70.0" height="24" rx="12.0" fill="#F5EFE6"/>
+<text x="547.0" y="574.0" font-size="11.5" fill="#0B3D5C" font-weight="600" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif">Negocio</text>
+<rect x="588.0" y="558" width="70.0" height="24" rx="12.0" fill="#E3EEF5"/>
+<text x="623.0" y="574.0" font-size="11.5" fill="#0B3D5C" font-weight="600" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif">Datos</text>
+<rect x="664.0" y="558" width="70.0" height="24" rx="12.0" fill="#F5EFE6"/>
+<text x="699.0" y="574.0" font-size="11.5" fill="#0B3D5C" font-weight="600" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif">Entidades</text>
+<text x="438" y="612" font-size="12.3" fill="#1F2328" font-weight="400" text-anchor="start" font-family="Inter, Segoe UI, Arial, sans-serif">• Terminales, rutas y buses</text>
+<text x="438" y="634" font-size="12.3" fill="#1F2328" font-weight="400" text-anchor="start" font-family="Inter, Segoe UI, Arial, sans-serif">• Viajes, búsqueda y calendario</text>
+<text x="438" y="656" font-size="12.3" fill="#1F2328" font-weight="400" text-anchor="start" font-family="Inter, Segoe UI, Arial, sans-serif">• Geometría de rutas (OSRM)</text>
+<text x="438" y="690" font-size="11.3" fill="#6B7782" font-weight="600" text-anchor="start" font-family="Inter, Segoe UI, Arial, sans-serif">EF Core Code First · DTOs · AutoMapper</text>
+<text x="438" y="707" font-size="11.3" fill="#6B7782" font-weight="600" text-anchor="start" font-family="Inter, Segoe UI, Arial, sans-serif">Valida el JWT con la misma clave</text>
+<rect x="800" y="500" width="330" height="220" rx="16" fill="#fff" stroke="#D9E1E8" stroke-width="1.2"/>
+<path d="M800 514 a14 14 0 0 1 14 -14 h302 a14 14 0 0 1 14 14 v30 h-330 z" fill="#F2662F"/>
+<text x="816" y="528" font-size="16" fill="#fff" font-weight="700" text-anchor="start" font-family="Outfit, Inter, Segoe UI, Arial, sans-serif">Microservicio Ventas</text>
+<text x="1114" y="528" font-size="12" fill="#fff" font-weight="500" text-anchor="end" font-family="Inter, Segoe UI, Arial, sans-serif">:5103</text>
+<rect x="816.0" y="558" width="70.0" height="24" rx="12.0" fill="#E3EEF5"/>
+<text x="851.0" y="574.0" font-size="11.5" fill="#0B3D5C" font-weight="600" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif">Api</text>
+<rect x="892.0" y="558" width="70.0" height="24" rx="12.0" fill="#F5EFE6"/>
+<text x="927.0" y="574.0" font-size="11.5" fill="#0B3D5C" font-weight="600" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif">Negocio</text>
+<rect x="968.0" y="558" width="70.0" height="24" rx="12.0" fill="#E3EEF5"/>
+<text x="1003.0" y="574.0" font-size="11.5" fill="#0B3D5C" font-weight="600" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif">Datos</text>
+<rect x="1044.0" y="558" width="70.0" height="24" rx="12.0" fill="#F5EFE6"/>
+<text x="1079.0" y="574.0" font-size="11.5" fill="#0B3D5C" font-weight="600" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif">Entidades</text>
+<text x="818" y="612" font-size="12.3" fill="#1F2328" font-weight="400" text-anchor="start" font-family="Inter, Segoe UI, Arial, sans-serif">• Mapa de asientos y reservas</text>
+<text x="818" y="634" font-size="12.3" fill="#1F2328" font-weight="400" text-anchor="start" font-family="Inter, Segoe UI, Arial, sans-serif">• Órdenes y boletos con QR</text>
+<text x="818" y="656" font-size="12.3" fill="#1F2328" font-weight="400" text-anchor="start" font-family="Inter, Segoe UI, Arial, sans-serif">• Anulación y embarque</text>
+<text x="818" y="690" font-size="11.3" fill="#6B7782" font-weight="600" text-anchor="start" font-family="Inter, Segoe UI, Arial, sans-serif">EF Core Code First · DTOs · AutoMapper</text>
+<text x="818" y="707" font-size="11.3" fill="#6B7782" font-weight="600" text-anchor="start" font-family="Inter, Segoe UI, Arial, sans-serif">Valida el JWT con la misma clave</text>
+<rect x="1180" y="500" width="330" height="220" rx="16" fill="#fff" stroke="#D9E1E8" stroke-width="1.2"/>
+<path d="M1180 514 a14 14 0 0 1 14 -14 h302 a14 14 0 0 1 14 14 v30 h-330 z" fill="#F2662F"/>
+<text x="1196" y="528" font-size="16" fill="#fff" font-weight="700" text-anchor="start" font-family="Outfit, Inter, Segoe UI, Arial, sans-serif">Microservicio Pagos</text>
+<text x="1494" y="528" font-size="12" fill="#fff" font-weight="500" text-anchor="end" font-family="Inter, Segoe UI, Arial, sans-serif">:5104</text>
+<rect x="1196.0" y="558" width="70.0" height="24" rx="12.0" fill="#E3EEF5"/>
+<text x="1231.0" y="574.0" font-size="11.5" fill="#0B3D5C" font-weight="600" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif">Api</text>
+<rect x="1272.0" y="558" width="70.0" height="24" rx="12.0" fill="#F5EFE6"/>
+<text x="1307.0" y="574.0" font-size="11.5" fill="#0B3D5C" font-weight="600" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif">Negocio</text>
+<rect x="1348.0" y="558" width="70.0" height="24" rx="12.0" fill="#E3EEF5"/>
+<text x="1383.0" y="574.0" font-size="11.5" fill="#0B3D5C" font-weight="600" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif">Datos</text>
+<rect x="1424.0" y="558" width="70.0" height="24" rx="12.0" fill="#F5EFE6"/>
+<text x="1459.0" y="574.0" font-size="11.5" fill="#0B3D5C" font-weight="600" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif">Entidades</text>
+<text x="1198" y="612" font-size="12.3" fill="#1F2328" font-weight="400" text-anchor="start" font-family="Inter, Segoe UI, Arial, sans-serif">• Pago simulado y comprobante</text>
+<text x="1198" y="634" font-size="12.3" fill="#1F2328" font-weight="400" text-anchor="start" font-family="Inter, Segoe UI, Arial, sans-serif">• Tarjeta, Yape, Plin, efectivo</text>
+<text x="1198" y="656" font-size="12.3" fill="#1F2328" font-weight="400" text-anchor="start" font-family="Inter, Segoe UI, Arial, sans-serif">• Reportes con SP</text>
+<text x="1198" y="690" font-size="11.3" fill="#6B7782" font-weight="600" text-anchor="start" font-family="Inter, Segoe UI, Arial, sans-serif">EF Core Code First · DTOs · AutoMapper</text>
+<text x="1198" y="707" font-size="11.3" fill="#6B7782" font-weight="600" text-anchor="start" font-family="Inter, Segoe UI, Arial, sans-serif">Valida el JWT con la misma clave</text>
+<path d="M640 400 V432 H205.0 V496" fill="none" stroke="#0B3D5C" stroke-width="1.8" marker-end="url(#fn)"/>
+<path d="M760 400 V462 H585.0 V496" fill="none" stroke="#0B3D5C" stroke-width="1.8" marker-end="url(#fn)"/>
+<path d="M880 400 V462 H965.0 V496" fill="none" stroke="#0B3D5C" stroke-width="1.8" marker-end="url(#fn)"/>
+<path d="M1000 400 V432 H1345.0 V496" fill="none" stroke="#0B3D5C" stroke-width="1.8" marker-end="url(#fn)"/>
+<rect x="40" y="860" width="1470" height="150" rx="16" fill="#fff" stroke="#0B3D5C" stroke-width="1.6"/>
+<ellipse cx="80" cy="935" rx="22" ry="9" fill="none" stroke="#0B3D5C" stroke-width="1.6"/>
+<path d="M58 935 v34 a22 9 0 0 0 44 0 v-34" fill="none" stroke="#0B3D5C" stroke-width="1.6"/>
+<path d="M58 952 a22 9 0 0 0 44 0" fill="none" stroke="#0B3D5C" stroke-width="1.2"/>
+<text x="232" y="892" font-size="16" fill="#0B3D5C" font-weight="700" text-anchor="start" font-family="Outfit, Inter, Segoe UI, Arial, sans-serif">SQL Server · ViajaPeDB</text>
+<text x="232" y="912" font-size="12" fill="#6B7782" font-weight="400" text-anchor="start" font-family="Inter, Segoe UI, Arial, sans-serif">Una base de datos, un esquema por microservicio</text>
+<rect x="116" y="926" width="234" height="66" rx="10" fill="#F5EFE6" stroke="#D9E1E8" stroke-width="1.2"/>
+<text x="130" y="952" font-size="13.5" fill="#0B3D5C" font-weight="700" text-anchor="start" font-family="Outfit, Inter, Segoe UI, Arial, sans-serif">esquema auth</text>
+<text x="130" y="974" font-size="11.3" fill="#1F2328" font-weight="400" text-anchor="start" font-family="Inter, Segoe UI, Arial, sans-serif">Usuarios</text>
+<rect x="440" y="926" width="290" height="66" rx="10" fill="#F5EFE6" stroke="#D9E1E8" stroke-width="1.2"/>
+<text x="454" y="952" font-size="13.5" fill="#0B3D5C" font-weight="700" text-anchor="start" font-family="Outfit, Inter, Segoe UI, Arial, sans-serif">esquema catalogo</text>
+<text x="454" y="974" font-size="11.3" fill="#1F2328" font-weight="400" text-anchor="start" font-family="Inter, Segoe UI, Arial, sans-serif">Terminales · Buses · Rutas · Viajes</text>
+<rect x="820" y="926" width="290" height="66" rx="10" fill="#F5EFE6" stroke="#D9E1E8" stroke-width="1.2"/>
+<text x="834" y="952" font-size="13.5" fill="#0B3D5C" font-weight="700" text-anchor="start" font-family="Outfit, Inter, Segoe UI, Arial, sans-serif">esquema ventas</text>
+<text x="834" y="974" font-size="11.3" fill="#1F2328" font-weight="400" text-anchor="start" font-family="Inter, Segoe UI, Arial, sans-serif">Ordenes · Boletos (índice único de asiento)</text>
+<rect x="1200" y="926" width="290" height="66" rx="10" fill="#F5EFE6" stroke="#D9E1E8" stroke-width="1.2"/>
+<text x="1214" y="952" font-size="13.5" fill="#0B3D5C" font-weight="700" text-anchor="start" font-family="Outfit, Inter, Segoe UI, Arial, sans-serif">esquema pagos</text>
+<text x="1214" y="974" font-size="11.3" fill="#1F2328" font-weight="400" text-anchor="start" font-family="Inter, Segoe UI, Arial, sans-serif">Pagos · 4 procedimientos almacenados</text>
+<path d="M205.0 720 V922" fill="none" stroke="#0B3D5C" stroke-width="1.8" marker-end="url(#fn)"/>
+<path d="M585.0 720 V922" fill="none" stroke="#0B3D5C" stroke-width="1.8" marker-end="url(#fn)"/>
+<path d="M965.0 720 V922" fill="none" stroke="#0B3D5C" stroke-width="1.8" marker-end="url(#fn)"/>
+<path d="M1345.0 720 V922" fill="none" stroke="#0B3D5C" stroke-width="1.8" marker-end="url(#fn)"/>
+<rect x="214.14" y="757" width="129.72000000000003" height="20" rx="10" fill="#fff" stroke="#0B3D5C" stroke-width="1"/>
+<text x="279.0" y="771" font-size="10.5" fill="#0B3D5C" font-weight="600" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif">EF Core · SqlClient</text>
+<path d="M840 720 V778 H710 V724" fill="none" stroke="#F2662F" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#fo)"/>
+<rect x="707.2" y="787" width="135.60000000000002" height="20" rx="10" fill="#fff" stroke="#F2662F" stroke-width="1"/>
+<text x="775.0" y="801" font-size="10.5" fill="#F2662F" font-weight="600" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif">GET /api/viajes/{id}</text>
+<path d="M1220 720 V778 H1090 V724" fill="none" stroke="#F2662F" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#fo)"/>
+<rect x="1072.5" y="787" width="165.0" height="20" rx="10" fill="#fff" stroke="#F2662F" stroke-width="1"/>
+<text x="1155.0" y="801" font-size="10.5" fill="#F2662F" font-weight="600" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif">GET orden · PUT confirmar</text>
+<rect x="1075.44" y="811" width="159.12" height="20" rx="10" fill="#fff" stroke="#F2662F" stroke-width="1"/>
+<text x="1155.0" y="825" font-size="10.5" fill="#F2662F" font-weight="600" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif">cabecera X-Clave-Interna</text>
+<rect x="40" y="1040" width="1470" height="88" rx="16" fill="#fff" stroke="#D9E1E8" stroke-width="1.2"/>
+<text x="58" y="1066" font-size="14" fill="#0B3D5C" font-weight="700" text-anchor="start" font-family="Outfit, Inter, Segoe UI, Arial, sans-serif">Flujo de una compra</text>
+<rect x="58" y="1080" width="133.7" height="32" rx="16" fill="#F5EFE6" stroke="#D9E1E8"/>
+<circle cx="74" cy="1096" r="11" fill="#0B3D5C"/>
+<text x="74" y="1100" font-size="11.5" fill="#fff" font-weight="700" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif">1</text>
+<text x="91" y="1100" font-size="12" fill="#1F2328" font-weight="600" text-anchor="start" font-family="Inter, Segoe UI, Arial, sans-serif">Buscar viajes</text>
+<path d="M193.7 1096 H205.7" fill="none" stroke="#6B7782" stroke-width="1.4" marker-end="url(#fg)"/>
+<rect x="213.7" y="1080" width="126.80000000000001" height="32" rx="16" fill="#F5EFE6" stroke="#D9E1E8"/>
+<circle cx="229.7" cy="1096" r="11" fill="#0B3D5C"/>
+<text x="229.7" y="1100" font-size="11.5" fill="#fff" font-weight="700" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif">2</text>
+<text x="246.7" y="1100" font-size="12" fill="#1F2328" font-weight="600" text-anchor="start" font-family="Inter, Segoe UI, Arial, sans-serif">Ver asientos</text>
+<path d="M342.5 1096 H354.5" fill="none" stroke="#6B7782" stroke-width="1.4" marker-end="url(#fg)"/>
+<rect x="362.5" y="1080" width="278.6" height="32" rx="16" fill="#F5EFE6" stroke="#D9E1E8"/>
+<circle cx="378.5" cy="1096" r="11" fill="#F2662F"/>
+<text x="378.5" y="1100" font-size="11.5" fill="#fff" font-weight="700" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif">3</text>
+<text x="395.5" y="1100" font-size="12" fill="#1F2328" font-weight="600" text-anchor="start" font-family="Inter, Segoe UI, Arial, sans-serif">POST /api/ordenes · reserva 10 min</text>
+<path d="M643.1 1096 H655.1" fill="none" stroke="#6B7782" stroke-width="1.4" marker-end="url(#fg)"/>
+<rect x="663.1" y="1080" width="133.7" height="32" rx="16" fill="#F5EFE6" stroke="#D9E1E8"/>
+<circle cx="679.1" cy="1096" r="11" fill="#0B3D5C"/>
+<text x="679.1" y="1100" font-size="11.5" fill="#fff" font-weight="700" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif">4</text>
+<text x="696.1" y="1100" font-size="12" fill="#1F2328" font-weight="600" text-anchor="start" font-family="Inter, Segoe UI, Arial, sans-serif">PUT pasajeros</text>
+<path d="M798.8 1096 H810.8" fill="none" stroke="#6B7782" stroke-width="1.4" marker-end="url(#fg)"/>
+<rect x="818.8" y="1080" width="333.8" height="32" rx="16" fill="#F5EFE6" stroke="#D9E1E8"/>
+<circle cx="834.8" cy="1096" r="11" fill="#F2662F"/>
+<text x="834.8" y="1100" font-size="11.5" fill="#fff" font-weight="700" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif">5</text>
+<text x="851.8" y="1100" font-size="12" fill="#1F2328" font-weight="600" text-anchor="start" font-family="Inter, Segoe UI, Arial, sans-serif">POST /api/pagos → Pagos confirma en Ventas</text>
+<path d="M1154.6 1096 H1166.6" fill="none" stroke="#6B7782" stroke-width="1.4" marker-end="url(#fg)"/>
+<rect x="1174.6" y="1080" width="133.7" height="32" rx="16" fill="#F5EFE6" stroke="#D9E1E8"/>
+<circle cx="1190.6" cy="1096" r="11" fill="#0B3D5C"/>
+<text x="1190.6" y="1100" font-size="11.5" fill="#fff" font-weight="700" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif">6</text>
+<text x="1207.6" y="1100" font-size="12" fill="#1F2328" font-weight="600" text-anchor="start" font-family="Inter, Segoe UI, Arial, sans-serif">Boleto con QR</text>
+</svg>
