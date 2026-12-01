@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ViajaPe.Pagos.Api/ViajaPe.Pagos.Api.csproj" />
+  <Project Path="ViajaPe.Pagos.Datos/ViajaPe.Pagos.Datos.csproj" />
+  <Project Path="ViajaPe.Pagos.Entidades/ViajaPe.Pagos.Entidades.csproj" />
+  <Project Path="ViajaPe.Pagos.Negocio/ViajaPe.Pagos.Negocio.csproj" />
+</Solution>
