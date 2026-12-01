@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ViajaPe.Catalogo.Api/ViajaPe.Catalogo.Api.csproj" />
+  <Project Path="ViajaPe.Catalogo.Datos/ViajaPe.Catalogo.Datos.csproj" />
+  <Project Path="ViajaPe.Catalogo.Entidades/ViajaPe.Catalogo.Entidades.csproj" />
+  <Project Path="ViajaPe.Catalogo.Negocio/ViajaPe.Catalogo.Negocio.csproj" />
+</Solution>
