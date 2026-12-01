@@ -62,38 +62,36 @@ Cada uno es dueño de una carpeta y trabaja en su rama. Así no se pisan archivo
 
 Si alguien termina antes, apoya al frontend con las pantallas de su propio servicio.
 
-## 5. Contratos (rutas acordadas)
+## 5. Contratos (rutas de la API)
 
-Todas se llaman por el gateway con el prefijo `/api`. Se respetan estos nombres para poder trabajar en paralelo.
+Todas se llaman por el gateway (`http://localhost:5000` en local) con el prefijo `/api`.
 
 **Auth**
-- `POST /api/auth/registro` (público)
-- `POST /api/auth/login` (público) devuelve `token`, `nombre`, `rol`, `expira`
-- `GET /api/usuarios` (Admin)
+- `POST /api/auth/registro` y `POST /api/auth/login` (públicos) devuelven `token`, `expira` y `usuario`
+- `GET /api/auth/perfil`
+- `GET|POST /api/usuarios`, `PUT|DELETE /api/usuarios/{id}`, `GET /api/usuarios/resumen` (Admin)
 
-**Catalogo**
-- `GET|POST|PUT|DELETE /api/terminales` (escritura: Admin)
-- `GET|POST|PUT|DELETE /api/rutas`
-- `GET|POST|PUT|DELETE /api/buses` (incluye pisos, filas y columnas)
-- `GET|POST|PUT|DELETE /api/viajes`
-- `GET /api/viajes/buscar?origen=&destino=&fecha=` (público)
-- `GET /api/viajes/{id}` devuelve bus, precio y capacidad
+**Catálogo**
+- `GET /api/terminales`, `GET /api/terminales/ciudades`, `GET /api/rutas`, `GET /api/rutas/{id}/mapa` (públicos)
+- `GET /api/viajes/buscar?origen=&destino=&fecha=` y `GET /api/viajes/calendario?origen=&destino=&fecha=` (públicos)
+- `GET /api/viajes/{id}` (público), `GET /api/viajes?desde=&hasta=&rutaId=` (Admin, Vendedor)
+- `POST|PUT|DELETE` de terminales, rutas, buses y viajes (Admin)
 
 **Ventas**
-- `GET /api/viajes/{id}/asientos` estado de cada asiento (libre, reservado, vendido)
-- `POST /api/reservas` reserva el asiento por 10 minutos
-- `POST /api/boletos` crea el boleto en estado pendiente de pago
-- `GET /api/boletos/mis-boletos` (Cliente)
-- `GET /api/boletos/{codigo}`
-- `PUT /api/boletos/{id}/confirmar` (lo llama Pagos)
-- `DELETE /api/boletos/{id}` anulación lógica (Vendedor, Admin)
+- `GET /api/asientos/{viajeId}` y `GET /api/asientos/ocupacion?ids=` (públicos)
+- `POST /api/ordenes` reserva los asientos por 10 minutos
+- `PUT /api/ordenes/{id}/pasajeros`, `GET /api/ordenes/{id}`, `DELETE /api/ordenes/{id}`
+- `GET /api/boletos/mis-boletos`, `GET /api/boletos/{codigo}`, `PUT /api/boletos/{id}/anular`
+- `GET /api/boletos/manifiesto/{viajeId}`, `PUT /api/boletos/{codigo}/embarque` (Admin, Vendedor)
+- `GET /api/boletos/resumen` (Admin)
+- `PUT /api/ordenes/{id}/confirmar` y `GET /api/ordenes/{id}/interno`: solo entre servicios, con la cabecera `X-Clave-Interna`
 
 **Pagos**
-- `POST /api/pagos` pago simulado, si es aprobado confirma el boleto
-- `GET /api/pagos/{boletoId}`
-- `GET /api/reportes/ventas-por-ruta`, `/ventas-por-dia`, `/ocupacion` (Admin)
+- `POST /api/pagos` (pago simulado; 201 aprobado, 422 rechazado)
+- `GET /api/pagos`, `GET /api/pagos/orden/{ordenId}`
+- `GET /api/reportes/resumen`, `/ventas-por-dia`, `/ventas-por-ruta`, `/ventas-por-metodo` (Admin, con procedimientos almacenados)
 
-Puertos locales: gateway 5000, auth 5101, catalogo 5102, ventas 5103, pagos 5104, frontend 5173.
+Puertos locales: gateway 5000, auth 5101, catálogo 5102, ventas 5103, pagos 5104, frontend 5173.
 
 ## 6. Flujo con Git
 
@@ -108,8 +106,8 @@ Puertos locales: gateway 5000, auth 5101, catalogo 5102, ventas 5103, pagos 5104
 
 | Cuándo | Qué |
 |---|---|
-| Lun 30 noche | Esqueleto de la solución en `develop` (proyectos de cada servicio, gateway y frontend). Cada uno hace pull a su rama |
-| Mar 1 mañana y tarde | Cada uno implementa su servicio o el frontend. Pull request a `develop` hasta las 18:00 |
+| Lun 30 noche | Servicios, gateway y frontend construidos y probados en local |
+| Mar 1 mañana y tarde | Cada uno sube su parte a su rama y abre su pull request a `develop` hasta las 18:00 |
 | Mar 1 noche | Integración, despliegue, datos de prueba, diagramas y diapositivas |
 | Mié 2 mañana | `develop` a `main`, ensayo de la demo |
 
