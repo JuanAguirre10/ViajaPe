@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ViajaPe.Auth.Api/ViajaPe.Auth.Api.csproj" />
+  <Project Path="ViajaPe.Auth.Datos/ViajaPe.Auth.Datos.csproj" />
+  <Project Path="ViajaPe.Auth.Entidades/ViajaPe.Auth.Entidades.csproj" />
+  <Project Path="ViajaPe.Auth.Negocio/ViajaPe.Auth.Negocio.csproj" />
+</Solution>
