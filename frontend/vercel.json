@@ -1,0 +1,16 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/:ruta*",
+      "destination": "http://viajape-gateway.runasp.net/api/:ruta*"
+    },
+    {
+      "source": "/estado",
+      "destination": "http://viajape-gateway.runasp.net/estado"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
