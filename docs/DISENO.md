@@ -45,6 +45,21 @@ Cuando un servicio necesita un dato de otro, se lo pide por HTTP y nunca lee su 
 | React + Vite | Arranque rápido y build liviano. Librerías: React Router, Lucide (íconos), Recharts (gráficos) y qrcode.react (boleto con QR). |
 | MapLibre + OpenFreeMap | Mapa vectorial claro sin API key ni tarjeta de crédito. Google Maps exige activar facturación. |
 
+**Temas del curso que se usaron y los que no:**
+
+| Semana | Tema | Uso en ViajaPe |
+|---|---|---|
+| S01 | POO en C# | Clases, interfaces por repositorio y servicio, herencia de DTOs (`UsuarioCrearDto : RegistroDto`). |
+| S04 y S05 | Procedimientos almacenados y eliminación lógica | Cuatro procedimientos de reportes en Pagos; eliminación lógica con `Activo` y boletos anulados. |
+| S06 y S07 | Librerías de clases y arquitectura en capas | Cada servicio tiene cuatro proyectos: Entidades, Datos, Negocio y Api. |
+| S09 | Middleware | Manejo global de errores, CORS, autenticación y el endpoint `/estado` del gateway. |
+| S11 | EF Core Code First | Migraciones y datos iniciales en los cuatro servicios. |
+| S12 a S15 | Web API, DTOs, AutoMapper, JWT y Ocelot | Base de toda la solución. |
+| S02 | WPF | No se usó: el sistema es web para que clientes y counters compren desde cualquier dispositivo. Una app de escritorio obligaría a instalarla en cada equipo. |
+| S03 | ADO.NET con `SqlConnection` y `SqlCommand` | No se usó directamente. EF Core trabaja sobre ADO.NET y ya administra conexiones, parámetros y transacciones. Escribir SQL a mano en cada repositorio duplicaría el mapeo que EF hace con las entidades y las migraciones. Los procedimientos de reportes se ejecutan con `Database.SqlQuery`, que sigue siendo una llamada parametrizada a SQL Server. |
+| S08 | MVC con Dapper | No se usó MVC porque se eligió API + frontend (ver arriba). Dapper es útil para consultas de solo lectura muy optimizadas, pero aquí EF Core cubre las consultas con `AsNoTracking`, proyecciones y paginación en el servidor. Mezclar dos mecanismos de acceso a datos en el mismo servicio complicaría el mantenimiento sin una ganancia real con este volumen de datos. |
+| S10 | EF Core Database First | Se partió de cero, así que Code First es lo adecuado: el esquema se versiona con migraciones junto al código y cada servicio crea sus propias tablas al desplegarse. Database First conviene cuando ya existe una base de datos heredada. |
+
 ## 3. Flujo cliente-servidor de una compra
 
 Todas las llamadas pasan por el gateway (`http://localhost:5000` en local).
