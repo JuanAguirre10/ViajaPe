@@ -9,7 +9,6 @@ obj/
 TestResults/
 publish/
 *.pubxml.user
-appsettings.Development.json
 appsettings.*.local.json
 .env
 .env.*

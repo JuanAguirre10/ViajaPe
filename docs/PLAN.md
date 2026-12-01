@@ -36,9 +36,19 @@ API Gateway (Ocelot, valida JWT)  :5000
 - DTOs para todo lo que entra y sale, mapeados con AutoMapper. Validaciones con Data Annotations.
 - EF Core Code First con migraciones y datos iniciales.
 - El token lo emite Auth; el gateway y cada servicio lo validan con la misma clave.
-- Nada sensible en el código: cadena de conexión, clave JWT y URLs de los servicios van en variables de entorno (`ConnectionStrings__Default`, `Jwt__Key`, `Servicios__CatalogoUrl`, etc.). Se sube un `appsettings.json` sin secretos y un `.env.example`.
+- Nada sensible en el código: cadena de conexión, clave JWT y URLs de los servicios van en variables de entorno (`ConnectionStrings__Default`, `Jwt__Key`, `Servicios__CatalogoUrl`, etc.). En el repo solo va `appsettings.Development.json` con valores locales (SQL Server con autenticación de Windows y una clave de desarrollo) y `.env.example` con las variables que se configuran en la nube.
 
-## 3. Reparto
+## 3. Roles del equipo
+
+| Integrante | Rol principal | Rol secundario |
+|---|---|---|
+| JuanAguirre10 | Líder técnico y arquitecto | DevOps: despliegue, variables de entorno, merges |
+| Cramess | Backend Catálogo | Base de datos: modelo E-R, migraciones y datos iniciales |
+| DYickcito | Backend Ventas | QA: pruebas del flujo completo de compra |
+| sant1ago-sl | Backend Pagos y reportes | Documentación: diapositivas y guion |
+| jru-dev | Frontend y UX | Demo en vivo |
+
+## 4. Reparto
 
 Cada uno es dueño de una carpeta y trabaja en su rama. Así no se pisan archivos.
 
@@ -52,7 +62,7 @@ Cada uno es dueño de una carpeta y trabaja en su rama. Así no se pisan archivo
 
 Si alguien termina antes, apoya al frontend con las pantallas de su propio servicio.
 
-## 4. Contratos (rutas acordadas)
+## 5. Contratos (rutas acordadas)
 
 Todas se llaman por el gateway con el prefijo `/api`. Se respetan estos nombres para poder trabajar en paralelo.
 
@@ -85,7 +95,7 @@ Todas se llaman por el gateway con el prefijo `/api`. Se respetan estos nombres 
 
 Puertos locales: gateway 5000, auth 5101, catalogo 5102, ventas 5103, pagos 5104, frontend 5173.
 
-## 5. Flujo con Git
+## 6. Flujo con Git
 
 1. Cada uno trabaja solo en su rama y en su carpeta.
 2. Antes de empezar el día: `git pull origin develop` en su rama.
@@ -94,7 +104,7 @@ Puertos locales: gateway 5000, auth 5101, catalogo 5102, ventas 5103, pagos 5104
 5. Cuando `develop` está estable y desplegado, se une a `main`. `main` es lo que se presenta.
 6. Commits cortos y en español: `Agrega busqueda de viajes`, `Corrige validacion de asiento`.
 
-## 6. Cronograma
+## 7. Cronograma
 
 | Cuándo | Qué |
 |---|---|
@@ -103,7 +113,7 @@ Puertos locales: gateway 5000, auth 5101, catalogo 5102, ventas 5103, pagos 5104
 | Mar 1 noche | Integración, despliegue, datos de prueba, diagramas y diapositivas |
 | Mié 2 mañana | `develop` a `main`, ensayo de la demo |
 
-## 7. Presentación (15 min, 3 min cada uno)
+## 8. Presentación (15 min, 3 min cada uno)
 
 | Integrante | Parte |
 |---|---|
@@ -113,7 +123,7 @@ Puertos locales: gateway 5000, auth 5101, catalogo 5102, ventas 5103, pagos 5104
 | sant1ago-sl | Pagos, reportes, DTOs y AutoMapper |
 | jru-dev | Demo en vivo y desafíos con sus soluciones |
 
-## 8. Cómo cubrimos la rúbrica
+## 9. Cómo cubrimos la rúbrica
 
 | Requisito | Dónde |
 |---|---|
