@@ -2,6 +2,14 @@
 
 Plataforma de venta de pasajes de bus interprovincial a nivel nacional.
 
+## En línea
+
+- Aplicación: https://viajape.vercel.app
+- Estado de los microservicios: https://viajape.vercel.app/estado
+- Swagger: http://viajape-auth.runasp.net/swagger, http://viajape-catalogo.runasp.net/swagger, http://viajape-ventas.runasp.net/swagger, http://viajape-pagos.runasp.net/swagger
+
+El frontend está en Vercel y reenvía `/api` al gateway Ocelot (`viajape-gateway.runasp.net`). El gateway y los cuatro microservicios están en MonsterASP con SQL Server.
+
 ## Stack
 
 - Backend: .NET 10, ASP.NET Core Web API, microservicios en capas
