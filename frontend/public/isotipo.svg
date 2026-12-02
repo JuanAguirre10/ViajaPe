@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 112">
+  <defs>
+    <mask id="carretera">
+      <rect width="120" height="112" fill="#fff"/>
+      <path d="M44 112 C30 90 40 66 84 50 L88 52 C58 68 54 90 70 112 Z" fill="#000"/>
+    </mask>
+  </defs>
+  <path d="M6 54 L31 21 L50 42 L56 37 L73 55 L91 37 L113 56 L76 103 Z" fill="#0B3D5C" stroke="#0B3D5C" stroke-width="9" stroke-linejoin="round" mask="url(#carretera)"/>
+  <path d="M54 103 C46 88 52 70 85 51.5" fill="none" stroke="#0B3D5C" stroke-width="2.4" stroke-dasharray="5.5 4.5" stroke-linecap="round"/>
+  <circle cx="85" cy="14" r="13" fill="#F2662F"/>
+</svg>
