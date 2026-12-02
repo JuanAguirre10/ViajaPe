@@ -1,0 +1,369 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1540 1225" width="1540" height="1225" font-family="Inter, Segoe UI, Arial, sans-serif">
+<defs>
+<marker id="uno" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M5 1 V11 M8.5 1 V11" stroke="#0B3D5C" stroke-width="1.6" fill="none"/></marker>
+<marker id="muchos" viewBox="0 0 14 14" refX="13" refY="7" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M1 7 L13 1 M1 7 L13 7 M1 7 L13 13 M1 2 V12" stroke="#0B3D5C" stroke-width="1.6" fill="none"/></marker>
+<marker id="flecha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#F2662F"/></marker>
+</defs>
+<rect width="1540" height="1225" fill="#FCFBF9"/>
+<text x="40" y="44" font-family="Outfit, Inter, Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#0B3D5C">ViajaPe · Modelo entidad-relación</text>
+<text x="40" y="68" font-size="13.5" fill="#6B7782">Base de datos ViajaPeDB en SQL Server. Un esquema por microservicio: cada servicio solo lee y escribe sus propias tablas.</text>
+<rect x="35" y="100" width="1150" height="410" rx="18" fill="#F5EFE6" fill-opacity=".55" stroke="#0B3D5C" stroke-width="1.5" stroke-dasharray="6 5"/>
+<rect x="53" y="87" width="319.3" height="26" rx="13" fill="#0B3D5C"/>
+<text x="67" y="105" font-family="Outfit, Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#fff">esquema catalogo<tspan font-weight="500" font-size="12" dx="10" fill-opacity=".85">servicio Catálogo :5102</tspan></text>
+<rect x="1210" y="100" width="300" height="410" rx="18" fill="#F5EFE6" fill-opacity=".55" stroke="#0B3D5C" stroke-width="1.5" stroke-dasharray="6 5"/>
+<rect x="1228" y="87" width="260.5" height="26" rx="13" fill="#0B3D5C"/>
+<text x="1242" y="105" font-family="Outfit, Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#fff">esquema auth<tspan font-weight="500" font-size="12" dx="10" fill-opacity=".85">servicio Auth :5101</tspan></text>
+<rect x="35" y="580" width="1150" height="615" rx="18" fill="#F5EFE6" fill-opacity=".55" stroke="#F2662F" stroke-width="1.5" stroke-dasharray="6 5"/>
+<rect x="53" y="567" width="289.9" height="26" rx="13" fill="#F2662F"/>
+<text x="67" y="585" font-family="Outfit, Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#fff">esquema ventas<tspan font-weight="500" font-size="12" dx="10" fill-opacity=".85">servicio Ventas :5103</tspan></text>
+<rect x="1210" y="580" width="300" height="615" rx="18" fill="#F5EFE6" fill-opacity=".55" stroke="#F2662F" stroke-width="1.5" stroke-dasharray="6 5"/>
+<rect x="1228" y="567" width="275.2" height="26" rx="13" fill="#F2662F"/>
+<text x="1242" y="585" font-family="Outfit, Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#fff">esquema pagos<tspan font-weight="500" font-size="12" dx="10" fill-opacity=".85">servicio Pagos :5104</tspan></text>
+<rect x="1235" y="130" width="250" height="244" rx="10" fill="#fff" stroke="#D9E1E8"/>
+<path d="M1235 140 a10 10 0 0 1 10 -10 h230 a10 10 0 0 1 10 10 v24 h-250 z" fill="#0B3D5C"/>
+<text x="1249" y="152" font-family="Outfit, Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#fff">Usuarios</text>
+<rect x="1243" y="168" width="24" height="13" rx="3" fill="#F2662F"/><text x="1255" y="178" font-size="8.5" font-weight="700" fill="#fff" text-anchor="middle">PK</text>
+<text x="1275" y="179" font-size="12.3" fill="#1F2328" font-weight="600">Id</text>
+<text x="1473" y="179" font-size="11" fill="#6B7782" text-anchor="end">int</text>
+<rect x="1236" y="185" width="248" height="21" fill="#F7F9FB"/>
+<text x="1275" y="200" font-size="12.3" fill="#1F2328">Nombres</text>
+<text x="1473" y="200" font-size="11" fill="#6B7782" text-anchor="end">nvarchar(80)</text>
+<text x="1275" y="221" font-size="12.3" fill="#1F2328">Apellidos</text>
+<text x="1473" y="221" font-size="11" fill="#6B7782" text-anchor="end">nvarchar(80)</text>
+<rect x="1236" y="227" width="248" height="21" fill="#F7F9FB"/>
+<rect x="1243" y="231" width="24" height="13" rx="3" fill="#E3EEF5"/><text x="1255" y="241" font-size="8.5" font-weight="700" fill="#0B3D5C" text-anchor="middle">UQ</text>
+<text x="1275" y="242" font-size="12.3" fill="#1F2328">Dni</text>
+<text x="1473" y="242" font-size="11" fill="#6B7782" text-anchor="end">nvarchar(8)</text>
+<rect x="1243" y="252" width="24" height="13" rx="3" fill="#E3EEF5"/><text x="1255" y="262" font-size="8.5" font-weight="700" fill="#0B3D5C" text-anchor="middle">UQ</text>
+<text x="1275" y="263" font-size="12.3" fill="#1F2328">Correo</text>
+<text x="1473" y="263" font-size="11" fill="#6B7782" text-anchor="end">nvarchar(120)</text>
+<rect x="1236" y="269" width="248" height="21" fill="#F7F9FB"/>
+<text x="1275" y="284" font-size="12.3" fill="#1F2328">Telefono</text>
+<text x="1473" y="284" font-size="11" fill="#6B7782" text-anchor="end">nvarchar(9) ?</text>
+<text x="1275" y="305" font-size="12.3" fill="#1F2328">ClaveHash</text>
+<text x="1473" y="305" font-size="11" fill="#6B7782" text-anchor="end">nvarchar(100)</text>
+<rect x="1236" y="311" width="248" height="21" fill="#F7F9FB"/>
+<text x="1275" y="326" font-size="12.3" fill="#1F2328">Rol</text>
+<text x="1473" y="326" font-size="11" fill="#6B7782" text-anchor="end">nvarchar(20)</text>
+<text x="1275" y="347" font-size="12.3" fill="#1F2328">Activo</text>
+<text x="1473" y="347" font-size="11" fill="#6B7782" text-anchor="end">bit</text>
+<rect x="1236" y="353" width="248" height="21" fill="#F7F9FB"/>
+<text x="1275" y="368" font-size="12.3" fill="#1F2328">FechaRegistro</text>
+<text x="1473" y="368" font-size="11" fill="#6B7782" text-anchor="end">datetime2</text>
+<rect x="60" y="130" width="250" height="202" rx="10" fill="#fff" stroke="#D9E1E8"/>
+<path d="M60 140 a10 10 0 0 1 10 -10 h230 a10 10 0 0 1 10 10 v24 h-250 z" fill="#0B3D5C"/>
+<text x="74" y="152" font-family="Outfit, Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#fff">Terminales</text>
+<rect x="68" y="168" width="24" height="13" rx="3" fill="#F2662F"/><text x="80" y="178" font-size="8.5" font-weight="700" fill="#fff" text-anchor="middle">PK</text>
+<text x="100" y="179" font-size="12.3" fill="#1F2328" font-weight="600">Id</text>
+<text x="298" y="179" font-size="11" fill="#6B7782" text-anchor="end">int</text>
+<rect x="61" y="185" width="248" height="21" fill="#F7F9FB"/>
+<text x="100" y="200" font-size="12.3" fill="#1F2328">Nombre</text>
+<text x="298" y="200" font-size="11" fill="#6B7782" text-anchor="end">nvarchar(100)</text>
+<text x="100" y="221" font-size="12.3" fill="#1F2328">Ciudad</text>
+<text x="298" y="221" font-size="11" fill="#6B7782" text-anchor="end">nvarchar(60)</text>
+<rect x="61" y="227" width="248" height="21" fill="#F7F9FB"/>
+<text x="100" y="242" font-size="12.3" fill="#1F2328">Departamento</text>
+<text x="298" y="242" font-size="11" fill="#6B7782" text-anchor="end">nvarchar(60)</text>
+<text x="100" y="263" font-size="12.3" fill="#1F2328">Direccion</text>
+<text x="298" y="263" font-size="11" fill="#6B7782" text-anchor="end">nvarchar(200)</text>
+<rect x="61" y="269" width="248" height="21" fill="#F7F9FB"/>
+<text x="100" y="284" font-size="12.3" fill="#1F2328">Latitud</text>
+<text x="298" y="284" font-size="11" fill="#6B7782" text-anchor="end">decimal(9,6)</text>
+<text x="100" y="305" font-size="12.3" fill="#1F2328">Longitud</text>
+<text x="298" y="305" font-size="11" fill="#6B7782" text-anchor="end">decimal(9,6)</text>
+<rect x="61" y="311" width="248" height="21" fill="#F7F9FB"/>
+<text x="100" y="326" font-size="12.3" fill="#1F2328">Activo</text>
+<text x="298" y="326" font-size="11" fill="#6B7782" text-anchor="end">bit</text>
+<rect x="345" y="130" width="250" height="181" rx="10" fill="#fff" stroke="#D9E1E8"/>
+<path d="M345 140 a10 10 0 0 1 10 -10 h230 a10 10 0 0 1 10 10 v24 h-250 z" fill="#0B3D5C"/>
+<text x="359" y="152" font-family="Outfit, Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#fff">Rutas</text>
+<rect x="353" y="168" width="24" height="13" rx="3" fill="#F2662F"/><text x="365" y="178" font-size="8.5" font-weight="700" fill="#fff" text-anchor="middle">PK</text>
+<text x="385" y="179" font-size="12.3" fill="#1F2328" font-weight="600">Id</text>
+<text x="583" y="179" font-size="11" fill="#6B7782" text-anchor="end">int</text>
+<rect x="346" y="185" width="248" height="21" fill="#F7F9FB"/>
+<rect x="353" y="189" width="24" height="13" rx="3" fill="#0B3D5C"/><text x="365" y="199" font-size="8.5" font-weight="700" fill="#fff" text-anchor="middle">FK</text>
+<text x="385" y="200" font-size="12.3" fill="#1F2328" font-weight="600">OrigenId</text>
+<text x="583" y="200" font-size="11" fill="#6B7782" text-anchor="end">int</text>
+<rect x="353" y="210" width="24" height="13" rx="3" fill="#0B3D5C"/><text x="365" y="220" font-size="8.5" font-weight="700" fill="#fff" text-anchor="middle">FK</text>
+<text x="385" y="221" font-size="12.3" fill="#1F2328" font-weight="600">DestinoId</text>
+<text x="583" y="221" font-size="11" fill="#6B7782" text-anchor="end">int</text>
+<rect x="346" y="227" width="248" height="21" fill="#F7F9FB"/>
+<text x="385" y="242" font-size="12.3" fill="#1F2328">DistanciaKm</text>
+<text x="583" y="242" font-size="11" fill="#6B7782" text-anchor="end">int</text>
+<text x="385" y="263" font-size="12.3" fill="#1F2328">DuracionMinutos</text>
+<text x="583" y="263" font-size="11" fill="#6B7782" text-anchor="end">int</text>
+<rect x="346" y="269" width="248" height="21" fill="#F7F9FB"/>
+<text x="385" y="284" font-size="12.3" fill="#1F2328">Geometria</text>
+<text x="583" y="284" font-size="11" fill="#6B7782" text-anchor="end">nvarchar(max) ?</text>
+<text x="385" y="305" font-size="12.3" fill="#1F2328">Activo</text>
+<text x="583" y="305" font-size="11" fill="#6B7782" text-anchor="end">bit</text>
+<rect x="630" y="130" width="250" height="202" rx="10" fill="#fff" stroke="#D9E1E8"/>
+<path d="M630 140 a10 10 0 0 1 10 -10 h230 a10 10 0 0 1 10 10 v24 h-250 z" fill="#0B3D5C"/>
+<text x="644" y="152" font-family="Outfit, Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#fff">Viajes</text>
+<rect x="638" y="168" width="24" height="13" rx="3" fill="#F2662F"/><text x="650" y="178" font-size="8.5" font-weight="700" fill="#fff" text-anchor="middle">PK</text>
+<text x="670" y="179" font-size="12.3" fill="#1F2328" font-weight="600">Id</text>
+<text x="868" y="179" font-size="11" fill="#6B7782" text-anchor="end">int</text>
+<rect x="631" y="185" width="248" height="21" fill="#F7F9FB"/>
+<rect x="638" y="189" width="24" height="13" rx="3" fill="#0B3D5C"/><text x="650" y="199" font-size="8.5" font-weight="700" fill="#fff" text-anchor="middle">FK</text>
+<text x="670" y="200" font-size="12.3" fill="#1F2328" font-weight="600">RutaId</text>
+<text x="868" y="200" font-size="11" fill="#6B7782" text-anchor="end">int</text>
+<rect x="638" y="210" width="24" height="13" rx="3" fill="#0B3D5C"/><text x="650" y="220" font-size="8.5" font-weight="700" fill="#fff" text-anchor="middle">FK</text>
+<text x="670" y="221" font-size="12.3" fill="#1F2328" font-weight="600">BusId</text>
+<text x="868" y="221" font-size="11" fill="#6B7782" text-anchor="end">int</text>
+<rect x="631" y="227" width="248" height="21" fill="#F7F9FB"/>
+<text x="670" y="242" font-size="12.3" fill="#1F2328">FechaSalida</text>
+<text x="868" y="242" font-size="11" fill="#6B7782" text-anchor="end">datetime2</text>
+<text x="670" y="263" font-size="12.3" fill="#1F2328">FechaLlegada</text>
+<text x="868" y="263" font-size="11" fill="#6B7782" text-anchor="end">datetime2</text>
+<rect x="631" y="269" width="248" height="21" fill="#F7F9FB"/>
+<text x="670" y="284" font-size="12.3" fill="#1F2328">PrecioPiso1</text>
+<text x="868" y="284" font-size="11" fill="#6B7782" text-anchor="end">decimal(10,2)</text>
+<text x="670" y="305" font-size="12.3" fill="#1F2328">PrecioPiso2</text>
+<text x="868" y="305" font-size="11" fill="#6B7782" text-anchor="end">decimal(10,2)</text>
+<rect x="631" y="311" width="248" height="21" fill="#F7F9FB"/>
+<text x="670" y="326" font-size="12.3" fill="#1F2328">Estado</text>
+<text x="868" y="326" font-size="11" fill="#6B7782" text-anchor="end">nvarchar(20)</text>
+<rect x="915" y="130" width="250" height="244" rx="10" fill="#fff" stroke="#D9E1E8"/>
+<path d="M915 140 a10 10 0 0 1 10 -10 h230 a10 10 0 0 1 10 10 v24 h-250 z" fill="#0B3D5C"/>
+<text x="929" y="152" font-family="Outfit, Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#fff">Buses</text>
+<rect x="923" y="168" width="24" height="13" rx="3" fill="#F2662F"/><text x="935" y="178" font-size="8.5" font-weight="700" fill="#fff" text-anchor="middle">PK</text>
+<text x="955" y="179" font-size="12.3" fill="#1F2328" font-weight="600">Id</text>
+<text x="1153" y="179" font-size="11" fill="#6B7782" text-anchor="end">int</text>
+<rect x="916" y="185" width="248" height="21" fill="#F7F9FB"/>
+<rect x="923" y="189" width="24" height="13" rx="3" fill="#E3EEF5"/><text x="935" y="199" font-size="8.5" font-weight="700" fill="#0B3D5C" text-anchor="middle">UQ</text>
+<text x="955" y="200" font-size="12.3" fill="#1F2328">Placa</text>
+<text x="1153" y="200" font-size="11" fill="#6B7782" text-anchor="end">nvarchar(7)</text>
+<text x="955" y="221" font-size="12.3" fill="#1F2328">Marca</text>
+<text x="1153" y="221" font-size="11" fill="#6B7782" text-anchor="end">nvarchar(40)</text>
+<rect x="916" y="227" width="248" height="21" fill="#F7F9FB"/>
+<text x="955" y="242" font-size="12.3" fill="#1F2328">Modelo</text>
+<text x="1153" y="242" font-size="11" fill="#6B7782" text-anchor="end">nvarchar(60)</text>
+<text x="955" y="263" font-size="12.3" fill="#1F2328">Pisos</text>
+<text x="1153" y="263" font-size="11" fill="#6B7782" text-anchor="end">int</text>
+<rect x="916" y="269" width="248" height="21" fill="#F7F9FB"/>
+<text x="955" y="284" font-size="12.3" fill="#1F2328">AsientosPiso1</text>
+<text x="1153" y="284" font-size="11" fill="#6B7782" text-anchor="end">int</text>
+<text x="955" y="305" font-size="12.3" fill="#1F2328">AsientosPiso2</text>
+<text x="1153" y="305" font-size="11" fill="#6B7782" text-anchor="end">int</text>
+<rect x="916" y="311" width="248" height="21" fill="#F7F9FB"/>
+<text x="955" y="326" font-size="12.3" fill="#1F2328">ServicioPiso1</text>
+<text x="1153" y="326" font-size="11" fill="#6B7782" text-anchor="end">nvarchar(30)</text>
+<text x="955" y="347" font-size="12.3" fill="#1F2328">ServicioPiso2</text>
+<text x="1153" y="347" font-size="11" fill="#6B7782" text-anchor="end">nvarchar(30) ?</text>
+<rect x="916" y="353" width="248" height="21" fill="#F7F9FB"/>
+<text x="955" y="368" font-size="12.3" fill="#1F2328">Activo</text>
+<text x="1153" y="368" font-size="11" fill="#6B7782" text-anchor="end">bit</text>
+<rect x="440" y="610" width="270" height="454" rx="10" fill="#fff" stroke="#D9E1E8"/>
+<path d="M440 620 a10 10 0 0 1 10 -10 h250 a10 10 0 0 1 10 10 v24 h-270 z" fill="#0B3D5C"/>
+<text x="454" y="632" font-family="Outfit, Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#fff">Ordenes</text>
+<rect x="448" y="648" width="24" height="13" rx="3" fill="#F2662F"/><text x="460" y="658" font-size="8.5" font-weight="700" fill="#fff" text-anchor="middle">PK</text>
+<text x="480" y="659" font-size="12.3" fill="#1F2328" font-weight="600">Id</text>
+<text x="698" y="659" font-size="11" fill="#6B7782" text-anchor="end">int</text>
+<rect x="441" y="665" width="268" height="21" fill="#F7F9FB"/>
+<rect x="448" y="669" width="24" height="13" rx="3" fill="#E3EEF5"/><text x="460" y="679" font-size="8.5" font-weight="700" fill="#0B3D5C" text-anchor="middle">UQ</text>
+<text x="480" y="680" font-size="12.3" fill="#1F2328">Codigo</text>
+<text x="698" y="680" font-size="11" fill="#6B7782" text-anchor="end">nvarchar(12)</text>
+<rect x="448" y="690" width="24" height="13" rx="3" fill="#fff" stroke="#F2662F" stroke-dasharray="2 1.5"/><text x="460" y="700" font-size="8.5" font-weight="700" fill="#F2662F" text-anchor="middle">REF</text>
+<text x="480" y="701" font-size="12.3" fill="#1F2328" font-weight="600">UsuarioId</text>
+<text x="698" y="701" font-size="11" fill="#6B7782" text-anchor="end">int</text>
+<rect x="441" y="707" width="268" height="21" fill="#F7F9FB"/>
+<text x="480" y="722" font-size="12.3" fill="#1F2328">CompradorNombre</text>
+<text x="698" y="722" font-size="11" fill="#6B7782" text-anchor="end">nvarchar(120)</text>
+<text x="480" y="743" font-size="12.3" fill="#1F2328">CompradorCorreo</text>
+<text x="698" y="743" font-size="11" fill="#6B7782" text-anchor="end">nvarchar(120) ?</text>
+<rect x="441" y="749" width="268" height="21" fill="#F7F9FB"/>
+<text x="480" y="764" font-size="12.3" fill="#1F2328">CompradorTelefono</text>
+<text x="698" y="764" font-size="11" fill="#6B7782" text-anchor="end">nvarchar(9) ?</text>
+<text x="480" y="785" font-size="12.3" fill="#1F2328">Canal</text>
+<text x="698" y="785" font-size="11" fill="#6B7782" text-anchor="end">nvarchar(10)</text>
+<rect x="441" y="791" width="268" height="21" fill="#F7F9FB"/>
+<rect x="448" y="795" width="24" height="13" rx="3" fill="#fff" stroke="#F2662F" stroke-dasharray="2 1.5"/><text x="460" y="805" font-size="8.5" font-weight="700" fill="#F2662F" text-anchor="middle">REF</text>
+<text x="480" y="806" font-size="12.3" fill="#1F2328" font-weight="600">ViajeId</text>
+<text x="698" y="806" font-size="11" fill="#6B7782" text-anchor="end">int</text>
+<text x="480" y="827" font-size="12.3" fill="#1F2328">Origen</text>
+<text x="698" y="827" font-size="11" fill="#6B7782" text-anchor="end">nvarchar(60)</text>
+<rect x="441" y="833" width="268" height="21" fill="#F7F9FB"/>
+<text x="480" y="848" font-size="12.3" fill="#1F2328">TerminalOrigen</text>
+<text x="698" y="848" font-size="11" fill="#6B7782" text-anchor="end">nvarchar(100)</text>
+<text x="480" y="869" font-size="12.3" fill="#1F2328">Destino</text>
+<text x="698" y="869" font-size="11" fill="#6B7782" text-anchor="end">nvarchar(60)</text>
+<rect x="441" y="875" width="268" height="21" fill="#F7F9FB"/>
+<text x="480" y="890" font-size="12.3" fill="#1F2328">TerminalDestino</text>
+<text x="698" y="890" font-size="11" fill="#6B7782" text-anchor="end">nvarchar(100)</text>
+<text x="480" y="911" font-size="12.3" fill="#1F2328">FechaSalida</text>
+<text x="698" y="911" font-size="11" fill="#6B7782" text-anchor="end">datetime2</text>
+<rect x="441" y="917" width="268" height="21" fill="#F7F9FB"/>
+<text x="480" y="932" font-size="12.3" fill="#1F2328">FechaLlegada</text>
+<text x="698" y="932" font-size="11" fill="#6B7782" text-anchor="end">datetime2</text>
+<text x="480" y="953" font-size="12.3" fill="#1F2328">BusPlaca</text>
+<text x="698" y="953" font-size="11" fill="#6B7782" text-anchor="end">nvarchar(7)</text>
+<rect x="441" y="959" width="268" height="21" fill="#F7F9FB"/>
+<text x="480" y="974" font-size="12.3" fill="#1F2328">Total</text>
+<text x="698" y="974" font-size="11" fill="#6B7782" text-anchor="end">decimal(10,2)</text>
+<text x="480" y="995" font-size="12.3" fill="#1F2328">Estado</text>
+<text x="698" y="995" font-size="11" fill="#6B7782" text-anchor="end">nvarchar(20)</text>
+<rect x="441" y="1001" width="268" height="21" fill="#F7F9FB"/>
+<text x="480" y="1016" font-size="12.3" fill="#1F2328">FechaCreacion</text>
+<text x="698" y="1016" font-size="11" fill="#6B7782" text-anchor="end">datetime2</text>
+<text x="480" y="1037" font-size="12.3" fill="#1F2328">ExpiraEn</text>
+<text x="698" y="1037" font-size="11" fill="#6B7782" text-anchor="end">datetime2</text>
+<rect x="441" y="1043" width="268" height="21" fill="#F7F9FB"/>
+<text x="480" y="1058" font-size="12.3" fill="#1F2328">FechaPago</text>
+<text x="698" y="1058" font-size="11" fill="#6B7782" text-anchor="end">datetime2 ?</text>
+<rect x="60" y="610" width="270" height="412" rx="10" fill="#fff" stroke="#D9E1E8"/>
+<path d="M60 620 a10 10 0 0 1 10 -10 h250 a10 10 0 0 1 10 10 v24 h-270 z" fill="#0B3D5C"/>
+<text x="74" y="632" font-family="Outfit, Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#fff">Boletos</text>
+<rect x="68" y="648" width="24" height="13" rx="3" fill="#F2662F"/><text x="80" y="658" font-size="8.5" font-weight="700" fill="#fff" text-anchor="middle">PK</text>
+<text x="100" y="659" font-size="12.3" fill="#1F2328" font-weight="600">Id</text>
+<text x="318" y="659" font-size="11" fill="#6B7782" text-anchor="end">int</text>
+<rect x="61" y="665" width="268" height="21" fill="#F7F9FB"/>
+<rect x="68" y="669" width="24" height="13" rx="3" fill="#E3EEF5"/><text x="80" y="679" font-size="8.5" font-weight="700" fill="#0B3D5C" text-anchor="middle">UQ</text>
+<text x="100" y="680" font-size="12.3" fill="#1F2328">Codigo</text>
+<text x="318" y="680" font-size="11" fill="#6B7782" text-anchor="end">nvarchar(12)</text>
+<rect x="68" y="690" width="24" height="13" rx="3" fill="#0B3D5C"/><text x="80" y="700" font-size="8.5" font-weight="700" fill="#fff" text-anchor="middle">FK</text>
+<text x="100" y="701" font-size="12.3" fill="#1F2328" font-weight="600">OrdenId</text>
+<text x="318" y="701" font-size="11" fill="#6B7782" text-anchor="end">int</text>
+<rect x="61" y="707" width="268" height="21" fill="#F7F9FB"/>
+<rect x="68" y="711" width="24" height="13" rx="3" fill="#E3EEF5"/><text x="80" y="721" font-size="8.5" font-weight="700" fill="#0B3D5C" text-anchor="middle">IX</text>
+<text x="100" y="722" font-size="12.3" fill="#1F2328">ViajeId</text>
+<text x="318" y="722" font-size="11" fill="#6B7782" text-anchor="end">int</text>
+<rect x="68" y="732" width="24" height="13" rx="3" fill="#E3EEF5"/><text x="80" y="742" font-size="8.5" font-weight="700" fill="#0B3D5C" text-anchor="middle">IX</text>
+<text x="100" y="743" font-size="12.3" fill="#1F2328">Asiento</text>
+<text x="318" y="743" font-size="11" fill="#6B7782" text-anchor="end">int</text>
+<rect x="61" y="749" width="268" height="21" fill="#F7F9FB"/>
+<text x="100" y="764" font-size="12.3" fill="#1F2328">Piso</text>
+<text x="318" y="764" font-size="11" fill="#6B7782" text-anchor="end">int</text>
+<text x="100" y="785" font-size="12.3" fill="#1F2328">Servicio</text>
+<text x="318" y="785" font-size="11" fill="#6B7782" text-anchor="end">nvarchar(30)</text>
+<rect x="61" y="791" width="268" height="21" fill="#F7F9FB"/>
+<text x="100" y="806" font-size="12.3" fill="#1F2328">Precio</text>
+<text x="318" y="806" font-size="11" fill="#6B7782" text-anchor="end">decimal(10,2)</text>
+<text x="100" y="827" font-size="12.3" fill="#1F2328">TipoDocumento</text>
+<text x="318" y="827" font-size="11" fill="#6B7782" text-anchor="end">nvarchar(10) ?</text>
+<rect x="61" y="833" width="268" height="21" fill="#F7F9FB"/>
+<text x="100" y="848" font-size="12.3" fill="#1F2328">NumeroDocumento</text>
+<text x="318" y="848" font-size="11" fill="#6B7782" text-anchor="end">nvarchar(12) ?</text>
+<text x="100" y="869" font-size="12.3" fill="#1F2328">Nombres</text>
+<text x="318" y="869" font-size="11" fill="#6B7782" text-anchor="end">nvarchar(80) ?</text>
+<rect x="61" y="875" width="268" height="21" fill="#F7F9FB"/>
+<text x="100" y="890" font-size="12.3" fill="#1F2328">Apellidos</text>
+<text x="318" y="890" font-size="11" fill="#6B7782" text-anchor="end">nvarchar(80) ?</text>
+<text x="100" y="911" font-size="12.3" fill="#1F2328">FechaNacimiento</text>
+<text x="318" y="911" font-size="11" fill="#6B7782" text-anchor="end">date ?</text>
+<rect x="61" y="917" width="268" height="21" fill="#F7F9FB"/>
+<text x="100" y="932" font-size="12.3" fill="#1F2328">Sexo</text>
+<text x="318" y="932" font-size="11" fill="#6B7782" text-anchor="end">nvarchar(1) ?</text>
+<text x="100" y="953" font-size="12.3" fill="#1F2328">Estado</text>
+<text x="318" y="953" font-size="11" fill="#6B7782" text-anchor="end">nvarchar(20)</text>
+<rect x="61" y="959" width="268" height="21" fill="#F7F9FB"/>
+<text x="100" y="974" font-size="12.3" fill="#1F2328">FechaAnulacion</text>
+<text x="318" y="974" font-size="11" fill="#6B7782" text-anchor="end">datetime2 ?</text>
+<text x="100" y="995" font-size="12.3" fill="#1F2328">MotivoAnulacion</text>
+<text x="318" y="995" font-size="11" fill="#6B7782" text-anchor="end">nvarchar(200) ?</text>
+<rect x="61" y="1001" width="268" height="21" fill="#F7F9FB"/>
+<text x="100" y="1016" font-size="12.3" fill="#1F2328">Embarcado</text>
+<text x="318" y="1016" font-size="11" fill="#6B7782" text-anchor="end">bit</text>
+<rect x="1235" y="610" width="270" height="433" rx="10" fill="#fff" stroke="#D9E1E8"/>
+<path d="M1235 620 a10 10 0 0 1 10 -10 h250 a10 10 0 0 1 10 10 v24 h-270 z" fill="#0B3D5C"/>
+<text x="1249" y="632" font-family="Outfit, Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#fff">Pagos</text>
+<rect x="1243" y="648" width="24" height="13" rx="3" fill="#F2662F"/><text x="1255" y="658" font-size="8.5" font-weight="700" fill="#fff" text-anchor="middle">PK</text>
+<text x="1275" y="659" font-size="12.3" fill="#1F2328" font-weight="600">Id</text>
+<text x="1493" y="659" font-size="11" fill="#6B7782" text-anchor="end">int</text>
+<rect x="1236" y="665" width="268" height="21" fill="#F7F9FB"/>
+<rect x="1243" y="669" width="24" height="13" rx="3" fill="#fff" stroke="#F2662F" stroke-dasharray="2 1.5"/><text x="1255" y="679" font-size="8.5" font-weight="700" fill="#F2662F" text-anchor="middle">REF</text>
+<text x="1275" y="680" font-size="12.3" fill="#1F2328" font-weight="600">OrdenId</text>
+<text x="1493" y="680" font-size="11" fill="#6B7782" text-anchor="end">int</text>
+<text x="1275" y="701" font-size="12.3" fill="#1F2328">OrdenCodigo</text>
+<text x="1493" y="701" font-size="11" fill="#6B7782" text-anchor="end">nvarchar(12)</text>
+<rect x="1236" y="707" width="268" height="21" fill="#F7F9FB"/>
+<rect x="1243" y="711" width="24" height="13" rx="3" fill="#fff" stroke="#F2662F" stroke-dasharray="2 1.5"/><text x="1255" y="721" font-size="8.5" font-weight="700" fill="#F2662F" text-anchor="middle">REF</text>
+<text x="1275" y="722" font-size="12.3" fill="#1F2328" font-weight="600">UsuarioId</text>
+<text x="1493" y="722" font-size="11" fill="#6B7782" text-anchor="end">int</text>
+<text x="1275" y="743" font-size="12.3" fill="#1F2328">Ruta</text>
+<text x="1493" y="743" font-size="11" fill="#6B7782" text-anchor="end">nvarchar(130)</text>
+<rect x="1236" y="749" width="268" height="21" fill="#F7F9FB"/>
+<text x="1275" y="764" font-size="12.3" fill="#1F2328">FechaSalida</text>
+<text x="1493" y="764" font-size="11" fill="#6B7782" text-anchor="end">datetime2</text>
+<text x="1275" y="785" font-size="12.3" fill="#1F2328">CantidadBoletos</text>
+<text x="1493" y="785" font-size="11" fill="#6B7782" text-anchor="end">int</text>
+<rect x="1236" y="791" width="268" height="21" fill="#F7F9FB"/>
+<text x="1275" y="806" font-size="12.3" fill="#1F2328">Monto</text>
+<text x="1493" y="806" font-size="11" fill="#6B7782" text-anchor="end">decimal(10,2)</text>
+<text x="1275" y="827" font-size="12.3" fill="#1F2328">Metodo</text>
+<text x="1493" y="827" font-size="11" fill="#6B7782" text-anchor="end">nvarchar(15)</text>
+<rect x="1236" y="833" width="268" height="21" fill="#F7F9FB"/>
+<text x="1275" y="848" font-size="12.3" fill="#1F2328">Estado</text>
+<text x="1493" y="848" font-size="11" fill="#6B7782" text-anchor="end">nvarchar(12)</text>
+<text x="1275" y="869" font-size="12.3" fill="#1F2328">MotivoRechazo</text>
+<text x="1493" y="869" font-size="11" fill="#6B7782" text-anchor="end">nvarchar(120) ?</text>
+<rect x="1236" y="875" width="268" height="21" fill="#F7F9FB"/>
+<rect x="1243" y="879" width="24" height="13" rx="3" fill="#E3EEF5"/><text x="1255" y="889" font-size="8.5" font-weight="700" fill="#0B3D5C" text-anchor="middle">UQ</text>
+<text x="1275" y="890" font-size="12.3" fill="#1F2328">NumeroOperacion</text>
+<text x="1493" y="890" font-size="11" fill="#6B7782" text-anchor="end">nvarchar(20)</text>
+<text x="1275" y="911" font-size="12.3" fill="#1F2328">Detalle</text>
+<text x="1493" y="911" font-size="11" fill="#6B7782" text-anchor="end">nvarchar(60)</text>
+<rect x="1236" y="917" width="268" height="21" fill="#F7F9FB"/>
+<text x="1275" y="932" font-size="12.3" fill="#1F2328">TipoComprobante</text>
+<text x="1493" y="932" font-size="11" fill="#6B7782" text-anchor="end">nvarchar(10) ?</text>
+<text x="1275" y="953" font-size="12.3" fill="#1F2328">NumeroComprobante</text>
+<text x="1493" y="953" font-size="11" fill="#6B7782" text-anchor="end">nvarchar(15) ?</text>
+<rect x="1236" y="959" width="268" height="21" fill="#F7F9FB"/>
+<text x="1275" y="974" font-size="12.3" fill="#1F2328">Ruc</text>
+<text x="1493" y="974" font-size="11" fill="#6B7782" text-anchor="end">nvarchar(11) ?</text>
+<text x="1275" y="995" font-size="12.3" fill="#1F2328">RazonSocial</text>
+<text x="1493" y="995" font-size="11" fill="#6B7782" text-anchor="end">nvarchar(150) ?</text>
+<rect x="1236" y="1001" width="268" height="21" fill="#F7F9FB"/>
+<text x="1275" y="1016" font-size="12.3" fill="#1F2328">Canal</text>
+<text x="1493" y="1016" font-size="11" fill="#6B7782" text-anchor="end">nvarchar(10)</text>
+<text x="1275" y="1037" font-size="12.3" fill="#1F2328">Fecha</text>
+<text x="1493" y="1037" font-size="11" fill="#6B7782" text-anchor="end">datetime2</text>
+<path d="M345 195.5 H334 V174.5 H310" fill="none" stroke="#0B3D5C" stroke-width="1.6" marker-start="url(#muchos)" marker-end="url(#uno)"/>
+<path d="M345 216.5 H322 V182.5 H310" fill="none" stroke="#0B3D5C" stroke-width="1.6" marker-start="url(#muchos)" marker-end="url(#uno)"/>
+<path d="M630 195.5 H613 V174.5 H595" fill="none" stroke="#0B3D5C" stroke-width="1.6" marker-start="url(#muchos)" marker-end="url(#uno)"/>
+<path d="M880 216.5 H897 V174.5 H915" fill="none" stroke="#0B3D5C" stroke-width="1.6" marker-start="url(#muchos)" marker-end="url(#uno)"/>
+<path d="M330 696.5 H390 V654.5 H440" fill="none" stroke="#0B3D5C" stroke-width="1.6" marker-start="url(#muchos)" marker-end="url(#uno)"/>
+<text x="340" y="172.5" font-size="11.5" font-weight="700" fill="#0B3D5C" text-anchor="start">1</text>
+<text x="327" y="189.5" font-size="11.5" font-weight="700" fill="#0B3D5C" text-anchor="end">N</text>
+<text x="619" y="172.5" font-size="11.5" font-weight="700" fill="#0B3D5C" text-anchor="start">1</text>
+<text x="612" y="189.5" font-size="11.5" font-weight="700" fill="#0B3D5C" text-anchor="end">N</text>
+<text x="891" y="172.5" font-size="11.5" font-weight="700" fill="#0B3D5C" text-anchor="end">1</text>
+<text x="898" y="210.5" font-size="11.5" font-weight="700" fill="#0B3D5C" text-anchor="start">N</text>
+<text x="384" y="652.5" font-size="11.5" font-weight="700" fill="#0B3D5C" text-anchor="end">1</text>
+<text x="348" y="690.5" font-size="11.5" font-weight="700" fill="#0B3D5C" text-anchor="start">N</text>
+<path d="M660 610 V334" fill="none" stroke="#F2662F" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#flecha)"/>
+<rect x="670" y="360" width="210.20000000000002" height="19" rx="9.5" fill="#fff" stroke="#F2662F" stroke-width="1"/>
+<text x="679" y="374" font-size="10.5" fill="#B4471C" font-weight="600">Ordenes.ViajeId → Viajes (HTTP)</text>
+<path d="M695 610 V545 H1305 V376" fill="none" stroke="#F2662F" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#flecha)"/>
+<rect x="860" y="533" width="235.0" height="19" rx="9.5" fill="#fff" stroke="#F2662F" stroke-width="1"/>
+<text x="869" y="547" font-size="10.5" fill="#B4471C" font-weight="600">Ordenes.UsuarioId → Usuarios (HTTP)</text>
+<path d="M1435 610 V376" fill="none" stroke="#F2662F" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#flecha)"/>
+<rect x="1272.6" y="550" width="154.4" height="19" rx="9.5" fill="#fff" stroke="#F2662F" stroke-width="1"/>
+<text x="1281.6" y="564" font-size="10.5" fill="#B4471C" font-weight="600">Pagos.UsuarioId (HTTP)</text>
+<path d="M1235 675.5 H780 V654.5 H712" fill="none" stroke="#F2662F" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#flecha)"/>
+<rect x="790" y="689.5" width="204.0" height="19" rx="9.5" fill="#fff" stroke="#F2662F" stroke-width="1"/>
+<text x="799" y="703.5" font-size="10.5" fill="#B4471C" font-weight="600">Pagos.OrdenId → Ordenes (HTTP)</text>
+<rect x="60" y="420" width="560" height="72" rx="10" fill="#fff" stroke="#0B3D5C" stroke-opacity=".4"/>
+<text x="72" y="442" font-size="11.5" fill="#1F2328"><tspan font-weight="700" fill="#0B3D5C">Índices únicos: </tspan>Buses.Placa · Rutas(OrigenId, DestinoId) · Usuarios.Correo y Dni</text>
+<text x="72" y="460" font-size="11.5" fill="#1F2328"><tspan font-weight="700" fill="#0B3D5C">Rutas.Geometria: </tspan>trazo por carretera precalculado con OSRM, guardado en JSON</text>
+<text x="72" y="478" font-size="11.5" fill="#1F2328"><tspan font-weight="700" fill="#0B3D5C">Eliminación lógica: </tspan>columna Activo en Terminales, Buses, Rutas y Usuarios</text>
+<rect x="760" y="420" width="400" height="72" rx="10" fill="#fff" stroke="#0B3D5C" stroke-opacity=".4"/>
+<text x="772" y="442" font-size="11.5" fill="#1F2328"><tspan font-weight="700" fill="#0B3D5C">Viajes.Estado: </tspan>Programado o Cancelado (cancelación lógica)</text>
+<text x="772" y="460" font-size="11.5" fill="#1F2328"><tspan font-weight="700" fill="#0B3D5C">Precio por piso: </tspan>PrecioPiso1 y PrecioPiso2</text>
+<text x="772" y="478" font-size="11.5" fill="#1F2328"><tspan font-weight="700" fill="#0B3D5C">Hora: </tspan>fechas guardadas en hora de Perú (America/Lima)</text>
+<rect x="60" y="1090" width="690" height="72" rx="10" fill="#fff" stroke="#F2662F" stroke-opacity=".4"/>
+<text x="72" y="1112" font-size="11.5" fill="#1F2328"><tspan font-weight="700" fill="#F2662F">UX_Boletos_AsientoActivo: </tspan>índice único filtrado (ViajeId, Asiento) WHERE Estado IN ('Reservado', 'Pagado')</text>
+<text x="72" y="1130" font-size="11.5" fill="#1F2328"><tspan font-weight="700" fill="#F2662F"></tspan>Impide vender dos veces el mismo asiento, incluso con dos compras al mismo tiempo.</text>
+<text x="72" y="1148" font-size="11.5" fill="#1F2328"><tspan font-weight="700" fill="#F2662F">Ordenes: </tspan>guarda una copia del viaje (origen, destino, horario, placa) al momento de la compra.</text>
+<rect x="1225" y="1055" width="270" height="108" rx="10" fill="#fff" stroke="#F2662F" stroke-opacity=".4"/>
+<text x="1237" y="1077" font-size="11.5" fill="#1F2328"><tspan font-weight="700" fill="#F2662F">Procedimientos almacenados</tspan></text>
+<text x="1237" y="1095" font-size="11.5" fill="#1F2328"><tspan font-weight="700" fill="#F2662F">· </tspan>pagos.usp_VentasPorDia</text>
+<text x="1237" y="1113" font-size="11.5" fill="#1F2328"><tspan font-weight="700" fill="#F2662F">· </tspan>pagos.usp_VentasPorRuta</text>
+<text x="1237" y="1131" font-size="11.5" fill="#1F2328"><tspan font-weight="700" fill="#F2662F">· </tspan>pagos.usp_VentasPorMetodo</text>
+<text x="1237" y="1149" font-size="11.5" fill="#1F2328"><tspan font-weight="700" fill="#F2662F">· </tspan>pagos.usp_ResumenPagos</text>
+<rect x="780" y="1090" width="390" height="94" rx="10" fill="#fff" stroke="#D9E1E8"/>
+<path d="M796 1114 H856" stroke="#0B3D5C" stroke-width="1.6" marker-start="url(#muchos)" marker-end="url(#uno)"/>
+<text x="870" y="1118" font-size="11.5" fill="#1F2328">Clave foránea (N a 1) dentro del esquema</text>
+<path d="M796 1140 H856" stroke="#F2662F" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#flecha)"/>
+<text x="870" y="1144" font-size="11.5" fill="#1F2328">Referencia lógica entre servicios (vía HTTP)</text>
+<text x="796" y="1170" font-size="10.5" fill="#6B7782">PK primaria · FK foránea · REF lógica · UQ única · IX índice · ? nulo</text>
+</svg>
