@@ -1,0 +1,57 @@
+name: Desplegar en MonsterASP
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: desplegar
+  cancel-in-progress: false
+
+jobs:
+  desplegar:
+    name: ${{ matrix.nombre }}
+    runs-on: windows-latest
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        include:
+          - nombre: Auth
+            proyecto: services/auth/ViajaPe.Auth.Api/ViajaPe.Auth.Api.csproj
+            sitio: site113057
+            secreto: WEBDEPLOY_AUTH
+          - nombre: Catalogo
+            proyecto: services/catalogo/ViajaPe.Catalogo.Api/ViajaPe.Catalogo.Api.csproj
+            sitio: site113058
+            secreto: WEBDEPLOY_CATALOGO
+          - nombre: Ventas
+            proyecto: services/ventas/ViajaPe.Ventas.Api/ViajaPe.Ventas.Api.csproj
+            sitio: site113059
+            secreto: WEBDEPLOY_VENTAS
+          - nombre: Pagos
+            proyecto: services/pagos/ViajaPe.Pagos.Api/ViajaPe.Pagos.Api.csproj
+            sitio: site113060
+            secreto: WEBDEPLOY_PAGOS
+          - nombre: Gateway
+            proyecto: gateway/ViajaPe.Gateway/ViajaPe.Gateway.csproj
+            sitio: site113056
+            secreto: WEBDEPLOY_GATEWAY
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.x
+
+      - name: Publicar
+        run: dotnet publish ${{ matrix.proyecto }} --configuration Release --output publish
+
+      - name: Subir por WebDeploy
+        uses: rasmusbuchholdt/simply-web-deploy@2.1.0
+        with:
+          website-name: ${{ matrix.sitio }}
+          server-computer-name: https://${{ matrix.sitio }}.siteasp.net:8172
+          server-username: ${{ matrix.sitio }}
+          server-password: ${{ secrets[matrix.secreto] }}
