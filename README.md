@@ -10,6 +10,8 @@ Plataforma de venta de pasajes de bus interprovincial a nivel nacional.
 
 El frontend está en Vercel y reenvía `/api` al gateway Ocelot (`viajape-gateway.runasp.net`). El gateway y los cuatro microservicios están en MonsterASP con SQL Server.
 
+El despliegue sale de este repositorio: cada push a `main` publica el frontend en Vercel (proyecto conectado a la carpeta `frontend`) y GitHub Actions (`.github/workflows/desplegar.yml`) compila el gateway y los cuatro microservicios y los sube a MonsterASP por WebDeploy. Las claves de producción son variables de entorno del hosting y secretos del repositorio.
+
 ## Stack
 
 - Backend: .NET 10, ASP.NET Core Web API, microservicios en capas
